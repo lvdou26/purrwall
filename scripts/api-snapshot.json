@@ -16,16 +16,16 @@
     "xyz"
   ],
   "spot": {
-    "tokens": 520,
-    "pairs": 356
+    "tokens": 523,
+    "pairs": 359
   },
   "outcomes": {
-    "total": 297,
-    "questions": 24,
-    "orphans": 187,
+    "total": 313,
+    "questions": 30,
+    "orphans": 179,
     "sportsMatches": 0,
     "undatedSportsMatches": [],
-    "templated": 289,
+    "templated": 305,
     "templates": [
       "aiModelHeadToHead",
       "awardCandidate",

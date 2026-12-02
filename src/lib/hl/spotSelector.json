@@ -1,10 +1,10 @@
 {
   "comment": "HL's spot SELECTOR lists, extracted verbatim from its production bundle (Mainnet). `strict`: the picker's Strict allowlist — BASE-token tokenIds (spotMeta.tokens[].tokenId, HL's selector field `spotId`); every pair on a listed base passes Strict. Entries are [tokenId, l1NameAtSync]; the name is documentation only, runtime matches on the exact tokenId. `hiddenBases` / `hiddenQuotes`: tokens HL hides from every selector surface (compared upper-cased against the displayed token name). DO NOT EDIT BY HAND — scripts/sync-spot-overrides.mjs re-scrapes and rewrites this file (canary job).",
   "source": {
-    "strict": "app.hyperliquid.xyz/assets/HIP4DisclaimerModal-ISZKFHrq.js",
-    "hidden": "app.hyperliquid.xyz/assets/config-CGaPHFYn.js"
+    "strict": "app.hyperliquid.xyz/assets/HIP4DisclaimerModal-CrYlkbAn.js",
+    "hidden": "app.hyperliquid.xyz/assets/config-BcgPwV3n.js"
   },
-  "syncedAt": "2026-11-25T12:47:29.393Z",
+  "syncedAt": "2026-12-02T13:05:12.330Z",
   "strict": [
     ["0xc1fb593aeffbeb02f85e0308e9956a90", "PURR"],
     ["0xbaf265ef389da684513d98d68edf4eae", "HFUN"],
@@ -60,6 +60,8 @@
     ["0xd7721f1acc95fd05516bdc5138ded7bc", "SKHYX"],
     ["0xc03b5b39372b9daa292adc59a8568263", "TREAD"],
     ["0x20b8c9d2f022ffd2aea4f7962b7b1d8b", "ONEAR"],
+    ["0x1a0d7ef3946be2742b75133328c06eb1", "WARS"],
+    ["0xba91b8fcaf3f411aaa2ccd4f96cbad18", "WBRL"],
     ["0x21ec4a5bea95b95778597ace250543a5", "EQQQQ"],
     ["0x7a1d6d9667e95042d67abf9a61bb67bb", "EQSPY"],
     ["0xfcf10d9a2abb0db07aba1bedffb62508", "EQNVDA"],
