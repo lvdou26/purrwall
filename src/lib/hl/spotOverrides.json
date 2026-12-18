@@ -1,7 +1,7 @@
 {
   "comment": "HL's spot display-name map, extracted verbatim from its production bundle (Mainnet section). DO NOT EDIT BY HAND — scripts/sync-spot-overrides.mjs re-scrapes and rewrites this file (the canary workflow, twice a day). Entries are [tokenIndex, l1Name, displayName]; markets.ts double-checks l1Name at runtime so an index reshuffle degrades to the raw name instead of mislabeling.",
-  "source": "app.hyperliquid.xyz/assets/config-CT9wEMEB.js",
-  "syncedAt": "2026-10-21T08:39:56.789Z",
+  "source": "app.hyperliquid.xyz/assets/config-HWXksrd4.js",
+  "syncedAt": "2026-12-18T19:44:12.934Z",
   "entries": [
     [197, "UBTC", "BTC"],
     [221, "UETH", "ETH"],
@@ -30,6 +30,7 @@
     [443, "UVIRT", "VIRTUAL"],
     [451, "UAVAX", "AVAX"],
     [513, "ONEAR", "NEAR"],
-    [842, "HNIL", "NIL"]
+    [842, "HNIL", "NIL"],
+    [1255, "LZCC", "CC"]
   ]
 }

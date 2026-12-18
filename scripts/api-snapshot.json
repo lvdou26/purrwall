@@ -1,7 +1,7 @@
 {
   "perps": {
     "listed": 235,
-    "active": 179
+    "active": 178
   },
   "hip3Dexs": [
     "abcd",
@@ -16,16 +16,16 @@
     "xyz"
   ],
   "spot": {
-    "tokens": 523,
-    "pairs": 359
+    "tokens": 526,
+    "pairs": 361
   },
   "outcomes": {
-    "total": 313,
-    "questions": 30,
-    "orphans": 179,
+    "total": 329,
+    "questions": 28,
+    "orphans": 203,
     "sportsMatches": 0,
     "undatedSportsMatches": [],
-    "templated": 305,
+    "templated": 321,
     "templates": [
       "aiModelHeadToHead",
       "awardCandidate",
@@ -81,7 +81,7 @@
     "mismatches": []
   },
   "spotSelector": {
-    "strictIds": 66,
+    "strictIds": 68,
     "gone": [],
     "pending": []
   }
